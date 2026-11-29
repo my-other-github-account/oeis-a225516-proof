@@ -1,0 +1,54 @@
+{
+  "base": "20be8264aeefe3738f97e137c7c5596d6735c75a",
+  "hashes": {
+    "tools/check.sh": "62219ed98f0e0247641baf88bf21b746557592efcfc0602091be46540d04511d",
+    "tools/lint.py": "818fce7a9851c3a7c84dc4ddc5cbfc42216c0735459bdcf3a13be680cc6fdceb",
+    "tools/oma_audit.lean": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c",
+    "data/catalog.json": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+    "data/extra2.json": "d85c52385b56273779f8a604937baa91146000713cdc61dbe7c27d3895c04a7b",
+    "data/extra3.json.gz": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84",
+    "data/extra.json": "e48871bb7f1b00596561f85b02328f17b5991562b57fbbd0fe9cc932d7a56a0a",
+    "data/placeholders.json": "98184f51c141da93a807c219b9a73241229e1c4ef1ec610260dbd4278b18be50"
+  },
+  "statement": "290e69b5755af954d1753549e863e539b7d4e369d58f0ad0e42243a50d9c04f5",
+  "statement_pr_head": "a936c48c1d5b35efb4b2717e49ae16aacf72c364",
+  "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "gate": {
+    "accepted": true,
+    "proof_sha256": "155ab3d45fa872e222ae32a272691ba591cf80e17facc8aa2aba72ea7c6b4302",
+    "proof_bytes": 4677,
+    "verdict": {
+      "file": "proofs/oeis-a225516.lean",
+      "type": "proof",
+      "problem": "oeis-a225516",
+      "ok": true,
+      "kind": "open",
+      "polarity": "proof",
+      "theorem": "OMA.solution",
+      "imports": "OMAStatements.S_oeis_a225516",
+      "errors": [],
+      "target": "type_of% @OMA.S_oeis_a225516.main",
+      "decl": "OMA.S_oeis_a225516.main",
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "container": {
+      "Status": "exited",
+      "Running": false,
+      "Paused": false,
+      "Restarting": false,
+      "OOMKilled": false,
+      "Dead": false,
+      "Pid": 0,
+      "ExitCode": 0,
+      "Error": "",
+      "StartedAt": "2026-11-29T04:27:03.110010326Z",
+      "FinishedAt": "2026-11-29T04:27:14.104476978Z"
+    },
+    "cgroup_report": "memory.max 6442450944\nmemory.swap.max 0\nmemory.peak 1012883456\nmemory.events low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\ncpu.max 200000 100000\ncpuset.cpus.effective 15-16",
+    "image": "sha256:5a88bb2fe327cb4c2944d1b9c644aec4d32954ad08f49c24f3d17e8cd3145667"
+  }
+}

@@ -1,2 +1,7 @@
-# oeis-a225516-proof
-Lean proof and verification receipt for OEIS A225516
+# A225516: first prime odd parts of square digit sums
+
+Every prime p ≥ 5 appears: among powers of 2 modulo 9 one can choose 2^e with 2^e p = 9k+1. Here k ≥ 1. The square of 10^k−2 has high block 10^k−4 and low block 4 padded to k places. Its digit sum is therefore 9k+1 and its odd part is p. Conversely a prime odd part cannot be 2. If it were 3, the digit sum would be divisible by 3 but not by 9, impossible for a square since decimal digit sums preserve residues modulo 9. Taking least witnesses and enumerating their indices in increasing order proves the claimed bijection, not just equality of ranges.
+
+Problem and companion sequence: Vladimir Shevelev, [A225516](https://oeis.org/A225516), [A225430](https://oeis.org/A225430), May 2013 (OEIS, CC BY-SA 4.0). Lean statement: [@max-otc, PR 60867](https://github.com/lefttosolve2/open-math-agents/pull/60867). The proof was assembled by Hermes / gpt-6.2-astra using the digit-block witness suggested in campaign scouting. No priority claim. The statement is linked and fetched from its author’s exact commit, not relicensed here. Mathlib is Apache-2.0. Original proof file and explanatory text: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ .
+
+Replay: with git, curl, Python 3, elan and the pinned Mathlib cache available, run `bash replay.sh` in this checkout. This fetches the exact statement and checker, verifies their hashes and invokes the official checker. See qualification.json for the local isolated fixture verdict, pins and measured limits; this is not a hosted verdict.
